@@ -80,7 +80,7 @@ BlogSpace is a comprehensive blogging platform that demonstrates modern web deve
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Harshith29124/blogspace-internship.git
+   git clone https://github.com/HarshithNayakaL/blogspace-internship.git
    cd blogspace-internship
    ```
 
@@ -219,7 +219,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Developer
 
 **Harshith**
-- GitHub: [@Harshith29124](https://github.com/Harshith29124)
+- GitHub: [@HarshithNayakaL](https://github.com/HarshithNayakaL)
 - LinkedIn: [Harshith Nayaka L](https://www.linkedin.com/in/harshith-nayaka-l-518b98348)
 
 ## Acknowledgments
